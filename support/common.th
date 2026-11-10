@@ -85,7 +85,7 @@ def a_u_debris (expr p) =
      for j = ypart llcorner q step 0.3u until ypart urcorner q:
        qq := ((-.1u,0)--(.2u,0)--(0,.2u)--cycle) rotated uniformdeviate(360)
          shifted((i,j) randomized 0.3u);
-       thdraw qq withpen PenC;
+       thdraw qq withpen PenC withcolor (0.5, 0.5, 0.5);
        thfill qq withcolor (0.9,0.9,0.9);
      endfor;
    endfor;
