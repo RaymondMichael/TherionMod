@@ -23,7 +23,7 @@ def a_u_blocks (expr p) =
             shifted ((i,j) randomized 1.0uu);
           if xpart (p intersectiontimes qq) < 0:
             thclean qq;
-            thdraw qq withpen PenC;
+            thdraw qq withpen PenC withcolor (0.5,0.5,0.5);
             thfill qq withcolor (0.6,0.6,0.6);
 #            thfill qq withcolor (0.8,0.8,0.8);
             pair aa, bb, cc, dd;
@@ -34,7 +34,7 @@ def a_u_blocks (expr p) =
             dd := point 3 of qq;
             rr := aa--bb--1/4[bb,dd]--1/4[aa,cc]--cycle;
             thclean rr;
-            thdraw rr withpen PenD;
+            thdraw rr withpen PenD withcolor (0.5,0.5,0.5);
             thfill rr withcolor (0.8,0.8,0.8);
 #            thfill rr withcolor (0.9,0.9,0.9);
           fi;
@@ -365,7 +365,7 @@ def l_u_rockborder_map (expr p) =
     fi
 
     % Draw original with PenC
-    thdraw p withpen PenC;
+    thdraw p withpen PenC withcolor (0.5,0.5,0.5);
 
     % Inward rotation for cycles, left for open paths
     if iscycle:
@@ -415,7 +415,7 @@ def l_u_rockborder_map (expr p) =
     endfor;
 
     % Outline the parallel path with PenD
-    thdraw q withpen PenD;
+    thdraw q withpen PenD withcolor (0.5,0.5,0.5);
 
     % Draw connecting lines between corresponding points
     t := 0;
