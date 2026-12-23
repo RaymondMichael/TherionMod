@@ -65,3 +65,7 @@ python3 th2_edit.py ./data --no-backup
 - Use `--no-backup` to disable backup creation.
 - `--mark-backsights` is enabled by default for `.th` inputs; use `--no-mark-backsights` to disable it.
 - Directory input processes only immediate `.th` and `.th2` files, not subdirectories. It always writes changes in place without backups and cannot be used with `--output`.
+## Skills
+
+- `docs/skills/topodroid-submission-prep.md`: TopoDroid submission preparation workflow and validation checklist.
+
